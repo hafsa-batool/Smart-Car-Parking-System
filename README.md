@@ -5,7 +5,7 @@ An **IoT-based automated car parking system** with integrated fire detection. Th
 
 This project was developed as a **Semester Project - Fall 2024** for the course **DLCA (Digital Logic and Computer Architecture)**.
 
----
+--
 
 ## 🎯 Objective
 The primary goal of this project is to design a car parking system that is:
